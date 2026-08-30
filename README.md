@@ -23,3 +23,4 @@ git clone https://github.com/Swensation/antigravity-preferences.git ~/.gemini/co
 ```
 
 Antigravity will automatically detect and apply these rules to all active sessions.
+

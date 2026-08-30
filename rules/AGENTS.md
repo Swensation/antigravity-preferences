@@ -50,3 +50,5 @@ Always reason through these systems concepts:
 1. **Portable & Idempotent**: Automation must be portable across personal laptop, MathWorks laptop, and VDI. Check state before acting.
 2. **Upstream First**: Foundational tools and rules belong in personal GitHub repositories (`Swensation/...`) so they can be accessed anywhere without firewall friction.
 3. **No Secrets in Code**: Credentials strictly via environment variables or credential managers.
+4. **Tooling Parity (Local & Cloud)**: Cloud runners and CI workflows must provide the exact same high-conviction tools (`replace_file_content`, `grep_search`, slice-based `view_file`) used in local Antigravity sessions. Never build crippled runner scripts that force models into primitive shell paging (`sed`/`cat`) loops. Exploration is budgeted at <= 2 turns before writing edits.
+
