@@ -8,7 +8,7 @@ Personal, portable user preferences and operational invariants for Google Antigr
 
 * **`plugin.json`**: Manifest declaring this bundle as an Antigravity plugin.
 * **`rules/AGENTS.md`**: Global rules discovered and loaded by Antigravity across all workspaces on the machine:
-  1. **Systems Thinking Update Matrix**: Enforces status updates formatted around Meadows' 4 dimensions (System Goal, Stock Transformed, Active Loop, Delays & Velocity).
+  1. **Simple & Direct Status Updates**: Brief, concise updates with key progress and next steps (no complex tables).
   2. **Conceptual Reporting**: High-level headers (`Category: Concept`) over code plumbing; measured empirical wall-clock times.
   3. **Engineering Invariants**: State preservation (no `git reset --hard` on failure), dual-gate verification (anti-rule beating), and adaptive rate-limit pacing.
 

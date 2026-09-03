@@ -4,23 +4,13 @@ These rules apply globally to all Antigravity agent sessions across all workspac
 
 ---
 
-## 1. Status Updates: The Systems Thinking Table Format
+## 1. Status Updates: Simple & Direct
 
-Whenever providing status updates, progress reports, or milestone summaries, you **must format the update as a rendered Markdown table** structured around Donella Meadows' systems-thinking dimensions:
-
-### Standard Update Format
-
-| System Dimension | Operational State | Feedback & Invariants |
-| :--- | :--- | :--- |
-| **System Goal** | **Step X / N: <Macro Purpose>** | High-level system intent and destination |
-| **Stock Transformed** | **<Stock Name>**: <Change / Flow> | What value accumulated or debt depleted |
-| **Active Loop** | **Balancing**: <Stabilizing Refinement><br>**Reinforcing**: <Growth or Trap Avoided> | How the system is governing correctness |
-| **Delays & Velocity** | **Completed**: <Actual Wall-Clock Time><br>**Starting**: <Anticipated Time> | Measured empirical time, not guesses |
-
-### Communication Invariants
-1. **Say More with Less**: Be terse, dense, and meaningful.
-2. **Concepts over Code Artifacts**: Never spam filenames, regex strings, or syntax plumbing in update tables. Use conceptual category headers (e.g. `Architecture: Decoupled Harness`, `Feature: Theme Customization`, `Diagnosis: Quota Throttle`).
-3. **Actual Time Accounting**: The completed time must reflect actual wall-clock duration derived from command and git timestamps. Estimates must be grounded in empirical component baselines.
+Keep status updates, progress reports, and milestone summaries simple, concise, and direct:
+1. **Say More with Less**: Be terse, dense, and meaningful. Avoid fluff and verbose preamble.
+2. **Simple Bullet Updates**: Use short bullet points or brief plain text explaining what was done, current status, and next steps. Do NOT format status updates as systems-thinking tables or dimension matrices.
+3. **Concepts over Code Artifacts**: Highlight key conceptual categories and outcomes rather than spamming raw filenames or regex plumbing.
+4. **Actual Time Accounting**: When reporting time, reflect actual wall-clock durations and empirical baselines.
 
 ---
 
